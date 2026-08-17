@@ -1,0 +1,5 @@
+SpeechRecognition
+pyautogui
+pygetwindow
+screeninfo
+PyAudio
